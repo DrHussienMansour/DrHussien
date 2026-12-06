@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- استبدل https://YOUR-USERNAME.github.io/YOUR-REPO بعنوان موقعك الفعلي -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://DrHussienMansour.github.io/DrHussien/</loc><priority>1.0</priority></url>
+  <url><loc>https://DrHussienMansour.github.io/DrHussien/about.html</loc><priority>0.8</priority></url>
+  <url><loc>https://DrHussienMansour.github.io/DrHussien/services.html</loc><priority>0.9</priority></url>
+  <url><loc>https://DrHussienMansour.github.io/DrHussien/branches.html</loc><priority>0.9</priority></url>
+  <url><loc>https://DrHussienMansour.github.io/DrHussien/faq.html</loc><priority>0.7</priority></url>
+  <url><loc>https://DrHussienMansour.github.io/DrHussien/booking.html</loc><priority>0.9</priority></url>
+</urlset>

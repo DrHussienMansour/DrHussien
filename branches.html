@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الفروع والمواعيد | عيادات دكتور حسين منصور</title>
+<meta name="description" content="فروع عيادات د. حسين منصور في الحامول و٦٩ وغرب تيرة مع العناوين ومواعيد العمل وخرائط الوصول.">
+<meta name="theme-color" content="#0F4C81">
+<meta property="og:title" content="الفروع والمواعيد | عيادات دكتور حسين منصور">
+<meta property="og:description" content="فروع عيادات د. حسين منصور في الحامول و٦٩ وغرب تيرة مع العناوين ومواعيد العمل وخرائط الوصول.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="js/tailwind-config.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="branches" class="antialiased selection:bg-medical-secondary selection:text-white pb-20 sm:pb-0">
+
+<div id="site-header"></div>
+
+<main>
+<section class="page-hero relative overflow-hidden">
+  <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-medical-secondary/20 blur-3xl"></div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16 relative">
+    <span class="inline-block text-medical-secondary font-bold text-sm mb-3">فروع العيادات</span>
+    <h1 class="text-3xl sm:text-4xl font-black text-white leading-snug">الفروع والمواعيد</h1>
+    <p class="text-white/80 mt-3 max-w-2xl leading-loose">ثلاثة فروع لتسهيل الوصول إليك. الحالة تتحدث تلقائيًا بتوقيت القاهرة.</p>
+  </div>
+</section>
+
+<section class="py-16 bg-medical-bg"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="grid lg:grid-cols-3 gap-6" data-render="branches"></div>
+
+  <div class="reveal mt-10 bg-white rounded-3xl border border-slate-100 shadow-card p-5 sm:p-8 overflow-x-auto">
+    <h2 class="font-extrabold text-lg text-medical-ink mb-5"><i class="fa-solid fa-calendar-week text-medical-secondary ml-2"></i>جدول المواعيد الأسبوعي</h2>
+    <table class="w-full text-sm text-center min-w-[560px]"><thead><tr class="text-slate-500"><th class="py-2 text-right">الفرع</th><th>السبت</th><th>الأحد</th><th>الإثنين</th><th>الثلاثاء</th><th>الأربعاء</th><th>الخميس</th><th>الجمعة</th></tr></thead><tbody id="week-body"></tbody></table>
+    <p class="text-xs text-slate-500 mt-4"><i class="fa-solid fa-circle-info ml-1"></i>يفضل التأكد من الموعد قبل الحضور عبر الاتصال أو واتساب.</p>
+  </div>
+
+  <div class="reveal mt-10 bg-white rounded-3xl border border-slate-100 shadow-card p-6 sm:p-8 flex flex-col sm:flex-row items-center gap-6">
+    <div class="w-16 h-16 rounded-2xl bg-medical-light text-medical-secondary flex items-center justify-center shrink-0"><i class="fa-solid fa-map-location-dot text-3xl"></i></div>
+    <div class="flex-1 text-center sm:text-right"><h2 class="font-extrabold text-lg text-medical-ink">موقع عيادة الحامول على الخريطة</h2><p class="text-slate-600 text-sm mt-1">افتح الموقع على خرائط جوجل واحصل على أسرع طريق للعيادة.</p></div>
+    <a href="https://maps.app.goo.gl/DfJqUaYBnVqjFvjT8" target="_blank" rel="noopener" class="px-7 py-3.5 rounded-xl bg-medical-primary hover:bg-medical-dark text-white font-bold transition-colors whitespace-nowrap"><i class="fa-solid fa-location-arrow ml-2"></i>افتح الخريطة</a>
+  </div>
+</div></section>
+<section class="py-16 bg-medical-light">
+  <div class="max-w-4xl mx-auto px-4 text-center reveal">
+    <h2 class="text-2xl sm:text-3xl font-black text-medical-ink mb-3">جاهز تحجز موعدك؟</h2>
+    <p class="text-slate-600 mb-7">اتصل أو ابعت رسالة واتساب وفريق العيادة هيرد عليك.</p>
+    <div class="flex flex-col sm:flex-row gap-3 justify-center">
+      <a href="booking.html" class="px-8 py-3.5 rounded-xl bg-whatsapp hover:bg-whatsapp-dark text-white font-bold flex items-center justify-center gap-2"><i class="fa-brands fa-whatsapp text-xl"></i>احجز عبر واتساب</a>
+      <a href="tel:+201043480076" class="px-8 py-3.5 rounded-xl bg-medical-primary hover:bg-medical-dark text-white font-bold flex items-center justify-center gap-2"><i class="fa-solid fa-phone-volume"></i><span dir="ltr">01043480076</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/data.js"></script>
+<script src="js/components.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

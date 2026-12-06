@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# بعد النشر: استبدل العنوان التالي برابط موقعك الفعلي
+Sitemap: https://DrHussienMansour.github.io/DrHussien/sitemap.xml
